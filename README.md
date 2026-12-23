@@ -1,7 +1,7 @@
 # Assignment 2 — Music Playlist System
 
 **Author:** Amina Yergalikyzy  
-**Language:** Java 17+
+**Language:** Java
 
 ## 1. Project Description
 
