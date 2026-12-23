@@ -66,5 +66,4 @@ public class Song {
     public String toString() {
         return title + " " + getArtist().getName() + " " + duration() + " " + plays + " " + likes ;
     }
-
 }
