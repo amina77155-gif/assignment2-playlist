@@ -51,11 +51,13 @@ java -cp out LabTests
 
 ### Main Program
 
-![Main Program Output](docs/main.png)
+![Main Program Output](docs/screenshots/main1.png)
+![Main Program Output](docs/screenshots/main2.png)
 
 ### Lab Tests
 
-![Lab Tests Output](docs/tests.png)
+![Lab Tests Output](docs/screenshots/tests.png)
+![Lab Tests Output](docs/screenshots/tests1.png)
 
 ## 6. Object-Oriented Programming Concepts
 
